@@ -1,13 +1,14 @@
 DeepintShield
-Copyright 2026 DeepintShield
+Copyright 2025 H3 Labs Inc.
+Modifications Copyright 2026 DeepintShield
 
-This product includes software derived from Bifrost, an open-source AI gateway
-originally developed by Maxim HQ (https://github.com/maximhq/bifrost), licensed
-under the Apache License, Version 2.0.
+This product includes software developed by H3 Labs Inc.
+Licensed under the Apache License, Version 2.0.
 
-Portions of the gateway core, provider adapters, and HTTP transport are based on
-that original work. In accordance with Section 4 of the Apache License, this
-notice retains attribution to the original copyright holder.
+Portions of the gateway core, provider adapters and HTTP transport are based
+on that original work and have been modified by DeepintShield. In accordance
+with Section 4 of the Apache License, this notice retains the attribution to
+the original copyright holder.
 
-The DeepintShield name, branding, and the additional security, governance, and
-agentic features are the property of DeepintShield.
+The DeepintShield name and branding are the property of DeepintShield and are
+not licensed under the Apache License.
